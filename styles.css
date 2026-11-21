@@ -617,19 +617,6 @@ address { font-style: normal; }
   }
   .lens-handle.on { display: block; }
   .lens-handle.grab { cursor: grabbing; }
-  /* a small grip on the rim says "drag me" */
-  .lens-handle::after {
-    content: "";
-    position: absolute;
-    left: 50%; bottom: 7px;
-    width: 26px; height: 4px;
-    margin-left: -13px;
-    border-radius: 2px;
-    background: var(--red);
-    opacity: 0.85;
-    transition: transform 140ms ease-out;
-  }
-  .lens-handle.grab::after { transform: scaleX(1.35); }
 
   /* without the 3D stage there is nothing to keep room for */
   .no-stage .hero, .no-stage .products, .no-stage #process, .no-stage #faq, .no-stage #contact { padding-top: calc(var(--bar-h) + 24px); }
