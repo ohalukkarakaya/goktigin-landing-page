@@ -10,7 +10,7 @@ Last updated: 2026-11-20
 ## Products
 
 - [Art of Menu](https://artofmenu.com): Guests scan the QR code on the table to see the menu, order and call a waiter. Owners run menus, prices, branches, tables and staff from one web panel, and prices can change with the hour and the weather on their own.
-- [Chaput](https://chaput.app): A social app for the goth community where women come first. It is not a dating app. Every profile is a tree, people tie chaputs to each other's trees, and men join once three women in the community approve them. Available on iOS and Android.
+- [Chaput](https://chaput.app): A women-led social network rooted in the Anatolian wish-tree tradition. Every profile is a 3D tree, and friends tie chaputs to each other's branches. Women set the tone: a man joins only after three women approve him. There are stories everyone can read, small games and free listings for roommates and events. It is not a dating app. Available on iOS and Android.
 - Benek: An app that connects pet owners with sitters they can trust. It is on hold while we put our time into Art of Menu and Chaput.
 
 ## Pages
@@ -30,7 +30,7 @@ Restaurant software made by Göktigin. Guests scan the QR code on the table to s
 
 ### What is Chaput?
 
-A social app for the goth community where women come first, made by Göktigin for iOS and Android. It is not a dating app: every profile is a tree others can tie a chaput to, and men join after three women approve them. More at chaput.app.
+A women-led social network made by Göktigin for iOS and Android, rooted in the Anatolian tradition of tying a chaput to a wish tree. Every profile is a 3D tree that friends tie chaputs to, and a man joins only after three women approve him. It also has stories, small games and free listings for roommates and events. It is not a dating app. More at chaput.app.
 
 ### Where is Göktigin based?
 
